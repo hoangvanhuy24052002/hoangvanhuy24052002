@@ -74,8 +74,6 @@ public class HarryHoang {
 
 <div align="center">
 
-<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=hoangvanhuy24052002&theme=tokyonight" />
-
 <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=hoangvanhuy24052002&theme=tokyonight" />
 <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=hoangvanhuy24052002&theme=tokyonight" />
 
