@@ -6,6 +6,7 @@
 
 <p>
   <a href="https://www.linkedin.com/in/vhuyh2405"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://huyhoang-port.vercel.app"><img src="https://img.shields.io/badge/Portfolio-1F3864?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
   <a href="https://github.com/hoangvanhuy24052002"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
   <img src="https://komarev.com/ghpvc/?username=hoangvanhuy24052002&style=for-the-badge&color=0e75b6&label=Profile+Views" alt="Profile views"/>
 </p>
@@ -62,11 +63,11 @@ public class HarryHoang {
 
 | Project | Description | Stack |
 |---|---|---|
-| 💼 **[Job-tracker](https://github.com/hoangvanhuy24052002/Job-tracker)** | Job application tracker REST API with JWT authentication, database migrations and integration tests | Java 21 · Spring Boot 3.5 · Spring Security (JWT) · PostgreSQL · Flyway · Testcontainers · Docker |
+| 💼 **[Job Tracker](https://github.com/hoangvanhuy24052002/Job-tracker)**<br>[🔗 Live demo](https://jobtracker-free.vercel.app) | Full-stack job tracking web app: drag-and-drop board by hiring stage, interview notes, JWT authentication and integration tests | Java 21 · Spring Boot 3.5 · Spring Security (JWT) · PostgreSQL · Flyway · Testcontainers · Docker · Vercel |
 | 🏦 **[spring-boot-banking-app](https://github.com/hoangvanhuy24052002/spring-boot-banking-app)** | Online banking web app with role-based access control and hashed passwords | Spring Boot 3 · Spring Security · BCrypt · Spring Data JPA · Thymeleaf |
 | 🛒 **[E-commerce-Project](https://github.com/hoangvanhuy24052002/E-commerce-Project)** | E-commerce web application | JavaScript |
 | ✅ **[task-manger](https://github.com/hoangvanhuy24052002/task-manger)** | Task board web app for creating and organizing tasks | JavaScript |
-| 🎨 **[My-Portfolio-](https://github.com/hoangvanhuy24052002/My-Portfolio-)** | Personal portfolio website | React · Vite |
+| 🎨 **[My-Portfolio-](https://github.com/hoangvanhuy24052002/My-Portfolio-)**<br>[🔗 Live site](https://huyhoang-port.vercel.app) | Personal portfolio website | React · Vite |
 
 ---
 
