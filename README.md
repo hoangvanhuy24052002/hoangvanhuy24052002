@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=180&section=header&text=Hi%2C%20I'm%20Harry%20Hoang%20👋&fontSize=40&fontColor=ffffff&animation=fadeIn&fontAlignY=38" width="100%"/>
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Java+Backend+Developer+☕;Spring+Boot+%7C+Spring+Security+%7C+JPA;Building+secure%2C+scalable+REST+APIs;Always+learning%2C+always+shipping+🚀" alt="Typing SVG" /></a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Java+Backend+Developer;Spring+Boot+%7C+Spring+Security+%7C+JPA;Building+secure%2C+scalable+REST+APIs;Always+learning%2C+always+shipping" alt="Typing SVG" /></a>
 
 <p>
   <a href="https://www.linkedin.com/in/vhuyh2405"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
@@ -74,12 +74,12 @@ public class HarryHoang {
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=hoangvanhuy24052002&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hoangvanhuy24052002&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" />
+<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=hoangvanhuy24052002&theme=tokyonight" />
+
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=hoangvanhuy24052002&theme=tokyonight" />
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=hoangvanhuy24052002&theme=tokyonight" />
 
 <img src="https://streak-stats.demolab.com?user=hoangvanhuy24052002&theme=tokyonight&hide_border=true" />
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=hoangvanhuy24052002&theme=tokyo-night&hide_border=true&area=true" />
 
 </div>
 
